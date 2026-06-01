@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Ti ❤️</title>
+
+<style>
+body{
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family: Arial, sans-serif;
+    text-align:center;
+    padding:30px;
+}
+
+.caja{
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0px 0px 20px rgba(0,0,0,0.2);
+}
+
+button{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#ff5c8d;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#ff2e6e;
+}
+
+.oculto{
+    display:none;
+}
+
+h1,h2{
+    color:#ff2e6e;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="caja">
+
+<div id="inicio">
+<h1>HOLA MI AMOR ❤️</h1>
+<p>He preparado algo especial para ti.</p>
+<p>Vas a tener que responder algunas preguntas.</p>
+<button onclick="mostrar('p1','inicio')">Comenzar</button>
+</div>
+
+<div id="p1" class="oculto">
+<h2>Pregunta 1</h2>
+<p>¿Qué te gusta más?</p>
+
+<button onclick="mensaje('Tus abrazos me hacen sentir querido, son lo mejor del mundo ❤️','p2')">
+Abrazos 🤗
+</button>
+
+<button onclick="mensaje('Tus besos tienen el poder de alegrarme cualquier día ❤️','p2')">
+Besitos 😘
+</button>
+</div>
+
+<div id="p2" class="oculto">
+<h2>Pregunta 2</h2>
+<p>¿Qué momento prefieres?</p>
+
+<button onclick="mensaje('No importa el lugar, a tu lado siempre es el mejor plan ❤️','p3')">
+Ir a pasear juntos
+</button>
+
+<button onclick="mensaje('No importa el restaurante, tu compañía hace que todo se vuelva bonito ❤️','p3')">
+Ir a comer juntos
+</button>
+</div>
+
+<div id="p3" class="oculto">
+<h2>Pregunta 3</h2>
+<p>¿Qué crees que me gusta más de ti?</p>
+
+<button onclick="mensaje('Tu sonrisa es una de mis cosas favoritas en el mundo ❤️','final')">
+Tu sonrisa
+</button>
+
+<button onclick="mensaje('Tu forma de ser fue lo que me enamoró de ti ❤️','final')">
+Tu forma de ser
+</button>
+</div>
+
+<div id="mensaje" class="oculto">
+<h2 id="texto"></h2>
+<button onclick="continuar()">Continuar</button>
+</div>
+
+<div id="final" class="oculto">
+
+<h1>✨ SORPRESA FINAL ✨</h1>
+
+<p>Quiero que sepas algo...</p>
+
+<p>
+Entre todas las personas,
+tú eres mi favorita.
+</p>
+
+<p>
+Gracias por darle color a mis días grises,
+por tu cariño, tu amor y tu paciencia,
+y por todos los momentos que compartimos.
+</p>
+
+<p>
+Tal vez no soy perfecto,
+pero hay algo que siempre tendré claro...
+</p>
+
+<h2>
+Elegirte a ti ha sido una de las mejores decisiones de mi vida.
+</h2>
+
+<p>
+Porque contigo todos mis días son más bonitos.
+Felicidad tiene 4 sílabas, pero mi felicidad eres tú.
+Porque desde que llegaste a mi vida,
+he vuelto a sonreír.
+</p>
+
+<h2>💖 Tengo una última pregunta 💖</h2>
+
+<h2>
+¿Me permites seguir creando recuerdos contigo?
+</h2>
+
+<p>
+Porque yo sí quiero.
+Eres mi sueño hecho realidad.
+</p>
+
+<h2>
+Te quiero mucho ❤️
+</h2>
+
+<p>
+Att: Leonardo
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+let siguiente="";
+
+function mostrar(mostrar, ocultar){
+document.getElementById(ocultar).style.display="none";
+document.getElementById(mostrar).style.display="block";
+}
+
+function mensaje(texto,proxima){
+
+siguiente=proxima;
+
+document.getElementById("p1").style.display="none";
+document.getElementById("p2").style.display="none";
+document.getElementById("p3").style.display="none";
+
+document.getElementById("texto").innerHTML=texto;
+document.getElementById("mensaje").style.display="block";
+}
+
+function continuar(){
+
+document.getElementById("mensaje").style.display="none";
+
+document.getElementById(siguiente).style.display="block";
+}
+
+</script>
+
+</body>
+</html>
